@@ -1,0 +1,32 @@
+{
+  "name": "archlens-mcp",
+  "version": "0.1.0",
+  "description": "MCP server for repository and architecture analysis",
+  "type": "module",
+  "main": "build/index.js",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "dev": "tsx src/index.ts",
+    "start": "node build/index.js",
+    "inspect": "npx -y @modelcontextprotocol/inspector node build/index.js"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "architecture",
+    "repository-analysis",
+    "typescript"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.27.1",
+    "fast-glob": "^3.3.3",
+    "ts-morph": "^27.0.2",
+    "zod": "^3.24.2"
+  },
+  "devDependencies": {
+    "@types/node": "^22.19.15",
+    "tsx": "^4.19.3",
+    "typescript": "^5.8.2"
+  }
+}
